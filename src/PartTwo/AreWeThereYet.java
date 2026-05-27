@@ -1,0 +1,15 @@
+package PartTwo;
+import java.util.Scanner;
+
+public class AreWeThereYet {
+    public static void main() {
+        Scanner scanner = new Scanner(System.in);
+        while (true) {
+            System.out.println("give a number ");
+            int number = Integer.valueOf(scanner.nextLine());
+            if (number == 4) {
+                break;
+            }
+        }
+    }
+}

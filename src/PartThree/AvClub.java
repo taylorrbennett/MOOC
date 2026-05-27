@@ -1,0 +1,21 @@
+package PartThree;
+import java.util.Scanner;
+
+public class AvClub {
+    public static void main() {
+        Scanner scanner = new Scanner(System.in);
+        while(true) {
+
+            String text = scanner.nextLine();
+            if (text.equals("")) {
+                break;
+            }
+            String[] pieces = text.split(" ");
+
+            for (int i = 0; i < pieces.length; i++) {
+                if (pieces[i].contains("av")) {
+                    System.out.println(pieces[i]);
+                }
+        }
+    }
+}}
